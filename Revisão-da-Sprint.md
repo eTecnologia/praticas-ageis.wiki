@@ -4,7 +4,7 @@
 <meta name=Generator content="Microsoft Word 15 (filtered)">
 <title>Revisão da Sprint</title>
 <style>
-<!--
+
 @media print {
     #main {
         padding-bottom: 1em !important; /* The default padding of 6em is too much for printouts */
@@ -202,7 +202,7 @@ div.WordSection1
 	{margin-bottom:0cm;}
 ul
 	{margin-bottom:0cm;}
--->
+
 </style>
 
 </head>
