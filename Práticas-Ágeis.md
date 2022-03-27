@@ -1,15 +1,5 @@
 Lista de Práticas Ágeis
 
+<a href="https://github.com/eTecnologia/praticas-ageis/wiki/Eventos-Scrum"><strong>**Eventos Scrum:**</strong></a>
 
-
-**Eventos Scrum:**
-
-* Planejamento da Sprint
-
-* Sprint
-
-* Reunião Diária
-
-* Revisão da Sprint
-
-* Retrospectiva da Sprint
+<a href=""><strong>**Eventos Kanban**</strong></a>
