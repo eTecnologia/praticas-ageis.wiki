@@ -1,4 +1,3 @@
-<strong>Eventos Scrum:</strong>
 Eventos no Scrum fazem parte do frameworks são obrigatórios, tem time box (duração fixa), geralmente são facilitados pelo Scrum Master.
 <BR>  
 A Sprint é um contêiner para todos os outros eventos. Cada evento no Scrum é uma oportunidade para inspecionar e adaptar os artefatos do Scrum. Esses eventos são planejados especificamente para permitir a transparência. Os eventos são usados no Scrum para criar regularidade e minimizar a necessidade 
